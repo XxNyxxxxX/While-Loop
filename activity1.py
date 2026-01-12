@@ -1,0 +1,7 @@
+n = int(input("Please enter a natural number: "))
+sum = 0
+i = 1
+while i<=n:
+    sum += i
+    i+=1
+print ("The result is", sum)
